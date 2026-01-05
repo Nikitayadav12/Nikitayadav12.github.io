@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nikita Yadav — Full Stack Developer</title>
+  <meta name="description" content="Nikita Yadav — Full Stack Developer, Python Developer, Data Solutions Engineer. Portfolio site." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-with-photo">
+    <img src="myphoto.jpg" alt="Nikita Photo" class="nav-photo">
+    <a class="brand" href="#home">Nikita Yadav</a>
+</div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section id="home" class="hero" aria-label="Home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1 class="typed">
+            Hi — I'm <span class="accent">Nikita Yadav</span>
+          </h1>
+          <p class="lead">Full Stack Developer • Python Developer • Data Solutions Engineer</p>
+          <p class="muted">Pune, Maharashtra · <a href="mailto:ynikita987@gmail.com">ynikita987@gmail.com</a> · +91 93228 84106</p>
+
+          <div class="hero-ctas">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#contact">Contact Me</a>
+            <a class="btn outline" href="https://github.com/nikita-yadav" target="_blank" rel="noopener">GitHub</a>
+          </div>
+
+          <ul class="quick-list">
+            <li><strong>M.Sc. (Mathematics)</strong> — SPPU (2024–2026 expected)</li>
+            <li><strong>B.Sc. (Mathematics)</strong> — SPPU (2021–2024) · CGPA: 9.15/10</li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <div class="avatar">
+            <!-- Replace with your photo: <img src="yourphoto.jpg" alt="Nikita Yadav"> -->
+            <div class="avatar-placeholder">NY</div>
+          </div>
+
+          <div class="summary">
+            <h3>Professional Summary</h3>
+            <p>Results-driven developer building scalable web apps with <strong>Django</strong> and the <strong>MERN</strong> stack. Skilled in RESTful APIs, database design, data analysis, and production-ready deployments.</p>
+            <a class="btn small" href="#certifications">Certifications</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-label="About">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-sub">I combine strong mathematical foundations with practical engineering — building products, pipelines and insights. I love clean code, efficient databases and data-driven features.</p>
+
+        <div class="two-col about-grid">
+          <div>
+            <h3>What I do</h3>
+            <ul class="checklist">
+              <li>Full-stack  applications </li>
+              <li>REST API design & authentication</li>
+              <li>Data analysis, EDA & visualization (Pandas, Matplotlib)</li>
+              <li>Database design & optimization (MongoDB, MySQL)</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Highlights</h3>
+            <ul class="checklist">
+              <li>Built Event Management System with role-based access</li>
+              <li>Performed EDA on 10k+ Zomato records and produced 15+ visualizations</li>
+              <li>Created normalized relational DB for Car & Wholesaler Management — improved queries by 30%</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section light" aria-label="Skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-col">
+            <h4>Frontend</h4>
+            <p>React.js · JavaScript (ES6+) · HTML5 · CSS3 · Bootstrap</p>
+            <div class="skill-bar">
+              <div class="bar" data-level="85">React & JS</div>
+            </div>
+          </div>
+
+          <div class="skill-col">
+            <h4>Backend & Databases</h4>
+            <p>Django · Django REST Framework · Node.js · Express · MongoDB · MySQL</p>
+            <div class="skill-bar">
+              <div class="bar" data-level="82">Django & APIs</div>
+            </div>
+          </div>
+
+          <div class="skill-col">
+            <h4>Data & Tools</h4>
+            <p>Python · Pandas · NumPy · Matplotlib · Seaborn · Jupyter</p>
+            <div class="skill-bar">
+              <div class="bar" data-level="78">Data Analysis</div>
+            </div>
+          </div>
+
+          <div class="skill-col">
+            <h4>Core Concepts</h4>
+            <p>OOP · MVC · Data Structures · Algorithmic thinking</p>
+            <div class="skill-bar">
+              <div class="bar" data-level="80">Problem Solving</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section" aria-label="Projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Selected projects — click a card for details</p>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card" data-project="p1" tabindex="0" role="button" aria-pressed="false">
+            <h3>Event Management System</h3>
+            <p>Django · SQLite · Bootstrap</p>
+            <div class="meta">Authentication · Admin dashboard · Optimized DB</div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-project="p2" tabindex="0" role="button">
+            <h3>Zomato Restaurant Data Analysis</h3>
+            <p>Python · Pandas · Matplotlib</p>
+            <div class="meta">EDA · 15+ Visualizations · Data cleaning</div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-project="p3" tabindex="0" role="button">
+            <h3>Car & Wholesaler Management DB</h3>
+            <p>MySQL · SQL · Database Design</p>
+            <div class="meta">Relational schema · Complex queries · Performance tuning</div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card" data-project="p4" tabindex="0" role="button">
+            <h3>Interactive Resume (Web)</h3>
+            <p>HTML · CSS · JS</p>
+            <div class="meta">Resume as website · Clean UI · Downloadable PDF</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal Template (hidden) -->
+    <div id="project-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+      <div class="modal-content">
+        <button id="modal-close" class="modal-close" aria-label="Close">×</button>
+        <h3 id="modal-title"></h3>
+        <p id="modal-tech"></p>
+        <div id="modal-body" class="modal-body"></div>
+        <div class="modal-actions">
+          <a id="modal-github" class="btn outline" href="#" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section light" aria-label="Certifications & Training">
+      <div class="container">
+        <h2 class="section-title">Certifications & Training</h2>
+        <div class="cert-grid">
+          <div class="cert">
+            <h4>Full Stack Development Course</h4>
+            <p>MERN, Django, Database Management</p>
+          </div>
+
+          <div class="cert">
+            <h4>MERN Stack On-Job Training (10 Days)</h4>
+            <p>Project-based training (MongoDB, Express, React, Node)</p>
+          </div>
+
+          <div class="cert">
+            <h4>Artificial Intelligence Masterclass (30 Days)</h4>
+            <p>Pantech E-Learning — ML fundamentals, Python for AI (Completed July 2025)</p>
+          </div>
+
+          <div class="cert">
+            <h4>AI–ML Internship (GNCIPL — 45 days)</h4>
+            <p>ML model development, data preprocessing, predictive modelling</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-label="Contact">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title">Get in touch</h2>
+          <p class="section-sub">I'm open to internships, projects and full-time roles. I reply quickly — let's connect.</p>
+
+          <ul class="contact-info">
+            <li><strong>Email:</strong> <a href="mailto:ynikita987@gmail.com">ynikita987@gmail.com</a></li>
+            <li><strong>Phone:</strong> +91 93228 84106</li>
+            <li><strong>Location:</strong> Pune, Maharashtra</li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/nikita-yadav-440827344/" target="_blank" rel="noopener">linkedin.com/in/nikita-yadav</a></li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" id="name" placeholder="Nikita Yadav" required />
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" id="email" placeholder="ynikita987@gmail.com" required />
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" id="message" rows="5" placeholder="How can I help?" required></textarea>
+          </label>
+
+          <div class="form-row">
+            <button type="submit" class="btn primary">Send Message</button>
+            <div id="form-status" class="form-status" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>© <span id="year"></span> Nikita Yadav · Full Stack Developer</div>
+        <div class="socials">
+          <a href="https://github.com/Nikitayadav12/" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/nikita-yadav-440827344/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
